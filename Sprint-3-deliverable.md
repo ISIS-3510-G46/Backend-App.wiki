@@ -15,6 +15,8 @@
 8. Map view (using Google Maps API) to look for nearby used-clothing shops (following our brand purpose).
 10. Creating a Post View using the camera of the device.
 11. Post detail view.
+12. Favorited posts view and functionality to add any post to favorites.
+13. Shopping cart functionlity where the user can add any post to the cart.
 
 Other features:
 
@@ -22,7 +24,9 @@ a. FastAPI Backend integration with PostgreSQL database.
 
 b. PostgreSQL database deployed in Supabase.
 
-c. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI.
+c. Storage system for post images integrated with AppWrite.
+
+d. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI.
 
 
 ## BQs for this sprint
