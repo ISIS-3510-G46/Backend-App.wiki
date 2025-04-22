@@ -66,17 +66,19 @@ We use this strategy only for the favorited posts by user and the shopping cart,
 
 Other features:
 
-a. FastAPI Backend integration with PostgreSQL database.
+a. FastAPI Backend integration with PostgreSQL database. 
 
-b. PostgreSQL database deployed in Supabase.
+b. PostgreSQL database deployed in Supabase. 
 
-c. Storage system for post images integrated with AppWrite.
+c. Storage system for post images integrated with AppWrite. 
 
-d. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI.
+d. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI. 
 
 
 ## BQs for this sprint
-...
+1. What are the geographical locations where many users like a determined brand on a given time? (Nicolas Camargo)
+* Answer would be: Those locations are X,Y, and Z (taken from users locations, into analytics to determine specific zones where more people have favorited each brand), for the given brand W, then we can sell this information to clothing companies or brands.
+* This is a type 4 question, as we would benefit from selling this data to brands/stores (for example Nike) that want to know where a lot of users are interested in the brand.
 
 
 ## Eventual connectivity strategies
