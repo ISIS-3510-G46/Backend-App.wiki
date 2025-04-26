@@ -3,7 +3,7 @@
 |---|---|
 | [Analytics](https://github.com/ISIS-3510-G46/Analytics-App) | [Analytics Release](https://github.com/ISIS-3510-G46/Analytics-App/releases/tag/sprint-3) |  
 | [Backend](https://github.com/ISIS-3510-G46/Backend-App)  | [Backend Release](https://github.com/ISIS-3510-G46/Backend-App/releases/tag/sprint-3)  | 
-| [Kotlin](https://github.com/ISIS-3510-G46/Kotlin-App)  | Kotlin Release  |
+| [Kotlin](https://github.com/ISIS-3510-G46/Kotlin-App)  | [Kotlin Release](https://github.com/ISIS-3510-G46/Kotlin-App/releases/tag/sprint-3)  |
 
 # Eventual connectivity solutions, strategies & scenarios
 For the eventual connectivity strategies we made use of enabling very few offline experiences for the user by using local storage in Room and temporal cache in ram. Taking this into account, **most of our views follow a always online strategy** as we need to retrieve posts for the user (taking as inspiration the design of MercadoLibre), that is why for all our views we have implemented a message that notifies the user the lack of internet connection (if there is no internet network or mobile data detected) as we see this is the most convient for our app case.
