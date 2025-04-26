@@ -98,5 +98,5 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 ...
 
 # Ethics video (ethical, environmental and social)
-...
+[Ethics video](https://youtu.be/z8hqPjkKUqQ)
 
