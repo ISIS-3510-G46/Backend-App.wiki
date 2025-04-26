@@ -2,7 +2,7 @@
 |Repository   | Release   |
 |---|---|
 | [Analytics](https://github.com/ISIS-3510-G46/Analytics-App) | [Analytics Release](https://github.com/ISIS-3510-G46/Analytics-App/releases/tag/sprint-3) |  
-| [Backend](https://github.com/ISIS-3510-G46/Backend-App)  | Backend Release  | 
+| [Backend](https://github.com/ISIS-3510-G46/Backend-App)  | [Backend Release](https://github.com/ISIS-3510-G46/Backend-App/releases/tag/sprint-3)  | 
 | [Kotlin](https://github.com/ISIS-3510-G46/Kotlin-App)  | Kotlin Release  |
 
 # Eventual connectivity solutions, strategies & scenarios
