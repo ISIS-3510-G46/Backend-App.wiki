@@ -91,6 +91,12 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 * Answer would be: given a registry of the X shopping carts corresponding to Y users, we can rank the Z items in order of id commonality, getting therefore a list from most to least popular, that can be sold to advertisers.
 * This is also a type 4 question, because the registration of an item in a shopping cart can correlate with a strong intent to buy, and therefore can result to be a pretty significant data point in predicting customer behavior in a way advertisers would be interested in, given this is an app that deals with fashion and clothing this is also data that can be sold to companies in the clothing scene (e.g. H&M, Zara, Nike).
 
+What percentage of users apply at least one filter when searching for products? (Franklin Fernandez)
+Answer would be: from all the search sessions carried out by X weekly-active users, Y % of them apply at least one filter (size, colour, price range or brand). Knowing this figure lets us decide whether the filter drawer is discoverable enough:
+if the percentage is low we can redesign the UI (default presets, contextual tips, quick chips);
+if it is high we can invest in more advanced or combinable filters and promote them in the catalogue.
+This is a type 3 question, because it measures adoption of a specific functionality that directly impacts user experience and product-search efficiency rather than generating revenue to sell to third parties.
+
 
 ## Eventual connectivity strategies
 1. Always online using generic fallback when no internet is available - for almost all of our views.
