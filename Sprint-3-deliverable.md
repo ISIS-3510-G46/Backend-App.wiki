@@ -1,6 +1,7 @@
 # Repositories for all Apps
 
 [Analytics](https://github.com/ISIS-3510-G46/Analytics-App)
+[Analytics Release](https://github.com/ISIS-3510-G46/Analytics-App/releases/tag/sprint-3)
 
 [Backend](https://github.com/ISIS-3510-G46/Backend-App)
 
