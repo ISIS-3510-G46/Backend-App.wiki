@@ -87,7 +87,9 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 3. Offline first with cache then network using generic fallback if no data and no internet is available - for posts images and recent products section in home view.
 
 ## Local storage strategies
-...
+1. Multiple structures that depend on user-specific data, like the shopping cart and favorites, are stored on-device. This is a strategy that allows us to fetch the database less times overall. We use Kotlin's Room feature for the sake of making all of this easier on our side
+2. We implement a single local database for the entire application, this means that multiple pieces of information are stored in different tables but the database is technically the same. This means that we won't have as much overhead as we would if our implementations were separate for each part of our system. Athough this means there is some amount of concern regarding a single point of failure, these are data structures that aren't exactly sensitive, so we are okay with it for now.
+3. We contact local storage through multi-threading, meaning queries to this database shouldn't be a blocking action on the main thread, and allows us to optimize local storage usage query times in a more efficient manner.
 
 ## Multi-threading strategies
 1. Use of coroutines, for delegating certain tasks to other threads (such as data fetching, writing operations, assigning values, etc).
