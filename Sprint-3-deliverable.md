@@ -108,7 +108,10 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 3. Use of dispatchers in the context of each coroutine started (IO dispatchers for optimized writing/reading data, Default for more intense cpu operations and Main for value assigning and panting in the UI views).
 
 ## Caching strategies
-...
+1. LRU cache for "recently added" section
+		we use a lightweight memory cache(a singleton) that stores only the lastes 6 items. this allow fast rendering of the highlighted section and short-term offline access. When new data arrives, the old one is automatically replaced
+2. Coil image cache
+		We use coil for the image caching, in particular because in comparison with glide, this feel more lightweight and natural with kotlin. Additionally excluding the fact that coil automatically manage the cache image, but limited for 20% of total ram for the app, this allow us to implement placeholder images for create a better user experience.
 
 # Ethics video (ethical, environmental and social)
 [Ethics video](https://youtu.be/z8hqPjkKUqQ)
