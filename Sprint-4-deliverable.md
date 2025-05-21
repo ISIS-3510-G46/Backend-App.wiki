@@ -191,7 +191,6 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 
 ### Sprint 3:
 
-## BQs for this sprint
 1. What are the geographical locations where many users like a determined brand on a given time? (Nicolas Camargo)
 * Answer would be: Those locations are X,Y, and Z (taken from users locations, into analytics to determine specific zones where more people have favorited each brand), for the given brand W, then we can sell this information to clothing companies or brands.
 * This is a type 4 question, as we would benefit from selling this data to brands/stores (for example Nike) that want to know where a lot of users are interested in the brand.
@@ -200,11 +199,11 @@ d. Analytics pipeline in the analytics repo with processing and visualization in
 * Answer would be: given a registry of the X shopping carts corresponding to Y users, we can rank the Z items in order of id commonality, getting therefore a list from most to least popular, that can be sold to advertisers.
 * This is also a type 4 question, because the registration of an item in a shopping cart can correlate with a strong intent to buy, and therefore can result to be a pretty significant data point in predicting customer behavior in a way advertisers would be interested in, given this is an app that deals with fashion and clothing this is also data that can be sold to companies in the clothing scene (e.g. H&M, Zara, Nike).
 
-What percentage of users apply at least one filter when searching for products? (Franklin Fernandez)
-Answer would be: from all the search sessions carried out by X weekly-active users, Y % of them apply at least one filter (size, colour, price range or brand). Knowing this figure lets us decide whether the filter drawer is discoverable enough:
+3. What percentage of users apply at least one filter when searching for products? (Franklin Fernandez)
+* Answer would be: from all the search sessions carried out by X weekly-active users, Y % of them apply at least one filter (size, colour, price range or brand). Knowing this figure lets us decide whether the filter drawer is discoverable enough:
 if the percentage is low we can redesign the UI (default presets, contextual tips, quick chips);
 if it is high we can invest in more advanced or combinable filters and promote them in the catalogue.
-This is a type 3 question, because it measures adoption of a specific functionality that directly impacts user experience and product-search efficiency rather than generating revenue to sell to third parties.
+* This is a type 3 question, because it measures adoption of a specific functionality that directly impacts user experience and product-search efficiency rather than generating revenue to sell to third parties.
 
 ### Sprint 4:
 
