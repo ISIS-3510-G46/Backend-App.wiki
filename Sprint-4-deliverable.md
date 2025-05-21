@@ -1,7 +1,12 @@
 # 1. Value proposition of the app
 
+Our used clothing app offers a modern, accessible solution to the challenges of sustainable fashion. By allowing users to easily list, browse, and purchase second hand clothing, we reduce waste and promote a circular economy. The app features intuitive navigation, robust filtering options (by color, size, price, category, and group), and a dynamic search system, enabling users to quickly find relevant items. A clean UI and internet availability checks ensure a smooth, responsive experience even under varied network conditions. With personalized product discovery and detailed post views, the platform makes both buying and selling great and trustworthy.
 
+One of the standout features is our integrated chat system, which allows real-time communication between buyers and sellers. This helps in the building of trust and improves transaction success by letting users clarify questions about item conditions, sizes, delivery, or meet-up arrangements. Unlike typical listings platforms where uncertainty can discourage buyers, our chat reduces friction in the decision-making process and keeps conversations tied to specific posts for convenience and security. It adds a social layer that improves engagement and boosts buyer confidence.
 
+The value of our platform is further enhanced through data-informed decisions. We collect user interaction data such as chat engagement frequency, user time activity, weather conditions based on user's location and top favorites item brands to answer key business questions—like which product types are in highest demand or how chat activity correlates with sales conversions. This allows us to optimize the user experience by tailoring recommendations, prioritizing users's conditions, and offering useful featured section to recent sellers. Over time, this data can also inform targeted promotions or alliances that allows us to collaborate with brands, in order to deliver a better user experience.
+
+Our proposed revenue model is designed to scale without compromising user experience. We plan to monetize through a combination of commissions on successful transactions, data selling alliances, post boosts, and enhanced visibility in search results. We could also introduce ad placements related to sustainable brands or delivery services. These models ensure that casual users can still enjoy the app for free, while power users gain access to tools that enhance visibility and increase the possibility of sales. In short, our app offers a great, data-driven ecosystem that combines usability, trust, and sustainability.
 
 # 2. Micro-optimizations
 
@@ -142,3 +147,101 @@ As we can analyze from the images, our micro-optimizations for this screen did n
 
 
 # List of all functionalities and design details implemented for this sprint
+
+
+## List of implemented features
+1. Login feature with firebase authentication (Sprint 2)
+2. Create account using email and password with firebase authentication (Sprint 2)
+3. Reset password with firebase authentication (Sprint 2)
+4. Home View; including search bar, bottom navigation bar, promotional banner and featured products. (Sprint 2)
+5. Discover section; to view all products. (Sprint 2)
+6. Filters for our discover section; for the user to sort and search for colors, sizes, genre, etc. (Sprint 2)
+7. Weather integration (using OpenWeather API); to show the user certain clothes based on the current weather using his location dynamically. (Sprint 2)
+8. Map view (using Google Maps API) to look for nearby used-clothing shops (following our brand purpose). (Sprint 2)
+10. Creating a Post View using the camera of the device. (Sprint 2)
+11. Post detail view. (Sprint 2-3)
+12. Favorited posts view and functionality to add any post to favorites. (Sprint 3)
+13. Shopping cart view and functionlity where the user can add any post to the cart or delete from there. (Sprint 3)
+14. Display card in home view when new posts of the user's most favorite brand is posted. (Sprint 3)
+15. Chat list view and chat with other users of posted clothes view. (Sprint 4)
+16. Better detailed post-ui (Sprint 4)
+17. ...
+
+Other features:
+
+a. FastAPI Backend integration with PostgreSQL database. 
+
+b. PostgreSQL database deployed in Supabase. 
+
+c. Storage system for post images integrated with AppWrite. 
+
+d. Analytics pipeline in the analytics repo with processing and visualization in Microsoft's PowerBI. 
+
+
+## Implemented BQs:
+
+### Sprint 2:
+
+- Type1: Which feature or section of our app has the highest latency or loading time? (Firebase performance)
+- Type1: Which devices are most commonly used by our userbase? (Firebase analytics)
+- Type4: Where are our users located currently? (Firebase analytics)
+- Type2: Which are the most published brands and the average price of them? (Analytics-app -> Dashboard)
+- Type2: How can a user look for a desired piece of clothing or specific characteristics? (PostgreSQL queries)
+- Type2: How can a user look for a near shop for used clothing? (Maps API)
+
+### Sprint 3:
+
+## BQs for this sprint
+1. What are the geographical locations where many users like a determined brand on a given time? (Nicolas Camargo)
+* Answer would be: Those locations are X,Y, and Z (taken from users locations, into analytics to determine specific zones where more people have favorited each brand), for the given brand W, then we can sell this information to clothing companies or brands.
+* This is a type 4 question, as we would benefit from selling this data to brands/stores (for example Nike) that want to know where a lot of users are interested in the brand.
+
+2. What are the most common items people have in their shopping carts? (Jaime Torres)
+* Answer would be: given a registry of the X shopping carts corresponding to Y users, we can rank the Z items in order of id commonality, getting therefore a list from most to least popular, that can be sold to advertisers.
+* This is also a type 4 question, because the registration of an item in a shopping cart can correlate with a strong intent to buy, and therefore can result to be a pretty significant data point in predicting customer behavior in a way advertisers would be interested in, given this is an app that deals with fashion and clothing this is also data that can be sold to companies in the clothing scene (e.g. H&M, Zara, Nike).
+
+What percentage of users apply at least one filter when searching for products? (Franklin Fernandez)
+Answer would be: from all the search sessions carried out by X weekly-active users, Y % of them apply at least one filter (size, colour, price range or brand). Knowing this figure lets us decide whether the filter drawer is discoverable enough:
+if the percentage is low we can redesign the UI (default presets, contextual tips, quick chips);
+if it is high we can invest in more advanced or combinable filters and promote them in the catalogue.
+This is a type 3 question, because it measures adoption of a specific functionality that directly impacts user experience and product-search efficiency rather than generating revenue to sell to third parties.
+
+### Sprint 4:
+
+1. Which time of the day is the best for posting taking into account user's active connections and engagement? (Nicolas Camargo)
+* Answer would be: The time is XX:YY:ZZ (taken from amount of users posts at timestamp, and analytics dashboard in firebase to see all activity throught the day), then for a given collaboration or selling for a given brand W, we can sell this information to clothing companies or brands.
+* This is a type 4 question, as we would benefit from selling this data to brands or publicity companies, to advertise in our app in the most used times of the day.
+
+2. ...
+
+3. ...
+
+
+
+
+## Eventual connectivity strategies
+1. Always online using generic fallback when no internet is available - for almost all of our views.
+2. Always offline using other generic fallback when no data is available - for our favorites and shopping cart views.
+3. Offline first with cache then network using generic fallback if no data and no internet is available - for posts images and recent products section in home view.
+
+## Local storage strategies
+1. Multiple structures that depend on user-specific data, like the shopping cart and favorites, are stored on-device. This is a strategy that allows us to fetch the database less times overall. We use Kotlin's Room feature for the sake of making all of this easier on our side
+2. We implement a single local database for the entire application, this means that multiple pieces of information are stored in different tables but the database is technically the same. This means that we won't have as much overhead as we would if our implementations were separate for each part of our system. Athough this means there is some amount of concern regarding a single point of failure, these are data structures that aren't exactly sensitive, so we are okay with it for now.
+3. We contact local storage through multi-threading, meaning queries to this database shouldn't be a blocking action on the main thread, and allows us to optimize local storage usage query times in a more efficient manner.
+
+## Multi-threading strategies
+1. Use of coroutines, for delegating certain tasks to other threads (such as data fetching, writing operations, assigning values, etc).
+2. Coroutines use in the context of each view model by implementing them with the "withContext", "lifecycleScope" and "viewModelScope" to have these new threads running only in the life cycle of the viewmodel and ended when the viewModel is no longer in view.
+3. Use of dispatchers in the context of each coroutine started (IO dispatchers for optimized writing/reading data, Default for more intense cpu operations and Main for value assigning and panting in the UI views).
+
+## Caching strategies
+1. LRU cache for "recently added" section
+		we use a lightweight memory cache(a singleton) that stores only the lastes 6 items. this allow fast rendering of the highlighted section and short-term offline access. When new data arrives, the old one is automatically replaced
+2. Coil image cache
+		We use coil for the image caching, in particular because in comparison with glide, this feel more lightweight and natural with kotlin. Additionally excluding the fact that coil automatically manage the cache image, but limited for 20% of total ram for the app, this allow us to implement placeholder images for create a better user experience.
+
+# Ethics video (ethical, environmental and social)
+
+... 
+
+
