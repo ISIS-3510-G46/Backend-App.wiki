@@ -1,3 +1,12 @@
+# Releases
+
+|Repository   | Release   |
+|---|---|
+| [Analytics](https://github.com/ISIS-3510-G46/Analytics-App) | [Analytics Release](https://github.com/ISIS-3510-G46/Analytics-App/releases/tag/sprint-3) |  
+| [Backend](https://github.com/ISIS-3510-G46/Backend-App)  | [Backend Release](https://github.com/ISIS-3510-G46/Backend-App/releases/tag/sprint-4)  | 
+| [Kotlin](https://github.com/ISIS-3510-G46/Kotlin-App)  | [Kotlin Release](https://github.com/ISIS-3510-G46/Kotlin-App/releases/tag/sprint-4)  |
+
+
 # 1. Value proposition of the app
 
 Our used clothing app offers a modern, accessible solution to the challenges of sustainable fashion. By allowing users to easily list, browse, and purchase second hand clothing, we reduce waste and promote a circular economy. The app features intuitive navigation, robust filtering options (by color, size, price, category, and group), and a dynamic search system, enabling users to quickly find relevant items. A clean UI and internet availability checks ensure a smooth, responsive experience even under varied network conditions. With personalized product discovery and detailed post views, the platform makes both buying and selling great and trustworthy.
