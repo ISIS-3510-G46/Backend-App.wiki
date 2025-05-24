@@ -175,7 +175,7 @@ As we can analyze from the images, our micro-optimizations for this screen did n
 15. Chat list view and chat with other users of posted clothes view. (Sprint 4)
 16. Better detailed post-ui (Sprint 4)
 17. Added query for posts of a specific user (Sprint 4)
-18. Added user profile screen (Sprint 4)
+18. Added user profile and configuration screen (Sprint 4)
 19. Added 'my posts' screen (Sprint 4)
 
 Other features:
