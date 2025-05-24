@@ -165,7 +165,9 @@ As we can analyze from the images, our micro-optimizations for this screen did n
 14. Display card in home view when new posts of the user's most favorite brand is posted. (Sprint 3)
 15. Chat list view and chat with other users of posted clothes view. (Sprint 4)
 16. Better detailed post-ui (Sprint 4)
-17. ...
+17. Added query for posts of a specific user (Sprint 4)
+18. Added user profile screen (Sprint 4)
+19. Added 'my posts' screen (Sprint 4)
 
 Other features:
 
@@ -211,7 +213,9 @@ if it is high we can invest in more advanced or combinable filters and promote t
 * Answer would be: The time is XX:YY:ZZ (taken from amount of users posts at timestamp, and analytics dashboard in firebase to see all activity throught the day), then for a given collaboration or selling for a given brand W, we can sell this information to clothing companies or brands.
 * This is a type 4 question, as we would benefit from selling this data to brands or publicity companies, to advertise in our app in the most used times of the day.
 
-2. ...
+2. What are the posts i (the user) am responsible for posting? (Jaime Torres)
+* Answer would be: Given a X set of posts, there exists a zero-or-higher Y subset, where there is a Z user ID related to the person who posted it. therefore, i can keep track of Y posts where i'm selling a clothing item of some sort.
+* This is a type 2 question, since it is answered to the user in the 'my posts' view on their profile. They can benefit by keeping track of which items are currently posted in our app
 
 3. ...
 
