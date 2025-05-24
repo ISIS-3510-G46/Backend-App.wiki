@@ -226,7 +226,9 @@ if it is high we can invest in more advanced or combinable filters and promote t
 * Answer would be: Given a X set of posts, there exists a zero-or-higher Y subset, where there is a Z user ID related to the person who posted it. therefore, i can keep track of Y posts where i'm selling a clothing item of some sort.
 * This is a type 2 question, since it is answered to the user in the 'my posts' view on their profile. They can benefit by keeping track of which items are currently posted in our app
 
-3. ...
+3. What are the best clothing items to recommend via push notifications based on current weather conditions?
+- Answer would be: given the current weather data (temperature X°C, condition Y) for a user's location, the system selects Z clothing items from our inventory that match those conditions. For example, if it's raining and cold, recommend waterproof jackets and warm layers; if it's sunny and hot, suggest light dresses and shorts. This creates personalized daily outfit suggestions sent as push notifications to keep users engaged and help them discover relevant products.
+- This is a type 2 question, because it provides direct value to users by offering personalized, weather-appropriate clothing recommendations that enhance their shopping experience and help them make better purchasing decisions.
 
 
 
