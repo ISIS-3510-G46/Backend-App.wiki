@@ -241,6 +241,7 @@ if it is high we can invest in more advanced or combinable filters and promote t
 
 # Ethics video (ethical, environmental and social)
 
+https://youtu.be/Tj6F0k9ig-c
 ... 
 
 
